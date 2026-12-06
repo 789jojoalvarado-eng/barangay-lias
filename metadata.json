@@ -1,0 +1,6 @@
+{
+  "name": "Barangay Lias Information System",
+  "description": "Web-based Barangay Management and Civil Registry Information System for Barangay Lias, Marilao, Bulacan, Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
